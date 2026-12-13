@@ -1,0 +1,73 @@
+{
+  "candidate": {
+    "name": "Sami Chebbi",
+    "email": "chebbi88@gmail.com",
+    "phone": "+1 931 338 5557",
+    "positions": [
+      "Private Chef",
+      "Assistant Private Chef",
+      "Executive Sous Chef",
+      "Sous Chef",
+      "Estate Chef",
+      "Traveling Private Chef",
+      "Event Chef",
+      "Personal Chef"
+    ],
+    "cuisines": [
+      "French",
+      "Italian",
+      "Middle Eastern",
+      "Asian",
+      "Mediterranean",
+      "International"
+    ],
+    "languages": [
+      "English",
+      "French",
+      "Arabic",
+      "Italian"
+    ],
+    "resume": "~/workspace/goals/full-time-private-chef-job/files/sami-chebbi-resume-healthy-dietary/sami-chebbi-resume.pdf"
+  },
+  "locations": [
+    "New York",
+    "New Jersey",
+    "Connecticut",
+    "The Hamptons"
+  ],
+  "nationwide": true,
+  "relocation": true,
+  "salary": {
+    "private_chef": [
+      100000,
+      150000
+    ],
+    "seasonal_sous": [
+      85000,
+      110000
+    ]
+  },
+  "rules": {
+    "direct_email_and_phone": true,
+    "no_login": true,
+    "no_uk_based": true,
+    "approval_before_send": true,
+    "never_pay_fees": true
+  },
+  "sources": [
+    "Indeed",
+    "LinkedIn",
+    "Google Jobs",
+    "Culinary Agents",
+    "Poached",
+    "Hcareers",
+    "private chef agencies",
+    "estate staffing",
+    "country clubs",
+    "luxury hotels"
+  ],
+  "schedule": {
+    "daily_search": "10:00 America/New_York",
+    "gmail_summary": "18:10 America/New_York"
+  }
+}
